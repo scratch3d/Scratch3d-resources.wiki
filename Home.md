@@ -4,5 +4,4 @@ Scratch3d is a new extension for the Scratchx program that enables scratch devel
 
 * [Documentation](https://github.com/scratch3d/Scratch3d-resources/wiki/Documentation)
 
-* Tutorials 
-
+* [Tutorials](https://github.com/scratch3d/Scratch3d-resources/wiki/Tutorials)
