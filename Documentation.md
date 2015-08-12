@@ -1,7 +1,7 @@
 # Blocks
 
 ### New 3D World 
-          ![](Scratch3d-resources/ScratchX Documentation Files/Blocks/Images/New World/Screen Shot 2015-08-11 at 6.09.41 PM.png)
+          ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20World/Screen%20Shot%202015-08-11%20at%206.09.41%20PM.png)
 ### Add Camera Controls
 
 ### Camera Look At
