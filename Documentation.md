@@ -35,13 +35,13 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Planet/Screen%20Shot%202015-08-11%20at%207.18.15%20PM.png)
 
 ### Move
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.24.21%20PM.png)
 
 ### Rotate
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.32.58%20PM.png)
 
 ### New Material 
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.41.40%20PM.png)
 
 ### Apply FPV Controls to Object
 ![]()
@@ -59,7 +59,7 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 ![]()
 
 ### Set Material Image
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.54.17%20PM.png)
 
 
 
