@@ -37,6 +37,8 @@ This block can rotate your camera along all 3-axis. (X,Y,Z)
 ### New Shape
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Shape/Screen%20Shot%202015-08-11%20at%206.37.17%20PM.png)
 
+The "New Shape" block allows you to easy add basic geometric shapes to your scene. The block currently has nine different geometric shapes from which you can choose. The dimensions of the different geometries can be altered by specifying different values in the 3 input fields after "Size:". Also the position of the geometry within your scene can be manipulated by changing the values in the X, Y, and Z input fields.
+
 ### New Light
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.20.05%20PM.png)
 
