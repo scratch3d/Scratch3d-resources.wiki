@@ -19,8 +19,20 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 ### Move Camera
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Move%20Camera/Screen%20Shot%202015-08-11%20at%206.29.13%20PM.png)
 
+The "Move Camera" block will move your scenes current camera a given number of steps in a given direction.
+
 ### Rotate Camera
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Rotate%20Camera/Screen%20Shot%202015-08-11%20at%206.21.40%20PM.png)
+
+The "Rotate Camera" block will rotate your camera by given number of degrees in a specified direction.
+This block can rotate your camera along all 3-axis. (X,Y,Z)
+
+* "Left" is a positive rotation along the Y axis.
+* "Right" is a negative rotation along the Y axis.
+* "Up" is a positive rotation along the X axis.
+* "Down" is a negative rotation along the X axis.
+* "Roll Left" is a positive rotation along the Z axis.
+* "Roll Right" is a negative rotation along the Z axis.
 
 ### New Shape
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Shape/Screen%20Shot%202015-08-11%20at%206.37.17%20PM.png)
