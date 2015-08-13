@@ -18,35 +18,48 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 
 ### Move Camera
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Move%20Camera/Screen%20Shot%202015-08-11%20at%206.29.13%20PM.png)
-### Rotate Camera
 
-### Camera Orbit
+### Rotate Camera
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Rotate%20Camera/Screen%20Shot%202015-08-11%20at%206.21.40%20PM.png)
 
 ### New Shape
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Shape/Screen%20Shot%202015-08-11%20at%206.37.17%20PM.png)
 
 ### New Light
+![]()
 
 ### New Characters
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Add%20Charecter/Screen%20Shot%202015-08-11%20at%207.57.29%20PM.png)
 
 ### New Planet
+![]()
 
 ### Move
+![]()
 
 ### Rotate
+![]()
 
 ### New Material 
+![]()
 
 ### Apply FPV Controls to Object
+![]()
 
 ### Apply Material
+![]()
 
 ### Scale
+![]()
 
 ### Change Material Color
+![]()
 
 ### When Key Pressed
+![]()
 
 ### Set Material Image
+![]()
 
-###
+
 
