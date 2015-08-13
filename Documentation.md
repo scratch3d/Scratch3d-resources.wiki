@@ -56,7 +56,7 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 ![]()
 
 ### When Key Pressed
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/When%20Key%20Pressed/Screen%20Shot%202015-08-11%20at%207.55.57%20PM.png)
 
 ### Set Material Image
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.54.17%20PM.png)
