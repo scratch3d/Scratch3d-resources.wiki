@@ -26,13 +26,13 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Shape/Screen%20Shot%202015-08-11%20at%206.37.17%20PM.png)
 
 ### New Light
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.20.05%20PM.png)
 
 ### New Characters
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Add%20Charecter/Screen%20Shot%202015-08-11%20at%207.57.29%20PM.png)
 
 ### New Planet
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Planet/Screen%20Shot%202015-08-11%20at%207.18.15%20PM.png)
 
 ### Move
 ![]()
