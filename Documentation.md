@@ -42,14 +42,7 @@ The "New Shape" block allows you to easy add basic geometric shapes to your scen
 ### New Light
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.20.05%20PM.png)
 
-The "New Light" block adds a new light of a given type, color, intensity, and position. The block currently three different light types. 
-
-* Light Type
-
-**The ambient light option creates a light the is evenly distributed thought your whole scene. 
-* Color 
-
-* Intensity
+The "New Light" block adds a new light of a given type, color, intensity, and position. To change the color of the light can be done for basic colors by enter just the color exp. red, green, blue. (Must be entered in all lowercase) The block can also take in any hexadecimal representation of a color. exp. "#FF0000" (red)
 
 ### New Characters
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Add%20Charecter/Screen%20Shot%202015-08-11%20at%207.57.29%20PM.png)
