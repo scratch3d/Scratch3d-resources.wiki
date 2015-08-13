@@ -45,6 +45,7 @@ The "New Shape" block allows you to easy add basic geometric shapes to your scen
 The "New Light" block adds a new light of a given type, color, intensity, and position. The block currently three different light types. 
 
 * Light Type
+
 **The ambient light option creates a light the is evenly distributed thought your whole scene. 
 * Color 
 
