@@ -11,6 +11,7 @@ The "New 3D World" block allows the programmer to add in a new 3-dimensional sce
 
 The "Add Camera Controls" block allows the programmer to add in a specified camera controls to their scene and control the speed at which the camera both moves and rotates. [Full Block Documentation ](https://github.com/scratch3d/Scratch3d-resources/wiki/Add-Camera-Controls)
 ### Camera Look At
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Camera%20Look%20At/Screen%20Shot%202015-08-11%20at%206.16.43%20PM.png)
 
 ### Move Camera
 
