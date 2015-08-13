@@ -24,7 +24,7 @@ The "Move Camera" block will move your scenes current camera a given number of s
 ### Rotate Camera
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Rotate%20Camera/Screen%20Shot%202015-08-11%20at%206.21.40%20PM.png)
 
-The "Rotate Camera" block will rotate your camera by given number of degrees in a specified direction.
+The "Rotate Camera" block will rotate your camera by a given number of degrees in a specified direction.
 This block can rotate your camera along all 3-axis. (X,Y,Z)
 
 * "Left" is a positive rotation along the Y axis.
