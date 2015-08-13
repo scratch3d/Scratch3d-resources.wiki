@@ -47,13 +47,13 @@ The "Camera Look At" block focus the camera one a specified side of a specified 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.38.15%20PM.png)
 
 ### Apply Material
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Apply%20Material%20To/Screen%20Shot%202015-08-13%20at%206.40.40%20PM.png)
 
 ### Scale
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Scale/Screen%20Shot%202015-08-13%20at%206.41.33%20PM.png)
 
 ### Change Material Color
-![]()
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Chane%20gaterial%20Color/Screen%20Shot%202015-08-13%20at%206.39.18%20PM.png)
 
 ### When Key Pressed
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/When%20Key%20Pressed/Screen%20Shot%202015-08-11%20at%207.55.57%20PM.png)
