@@ -53,39 +53,77 @@ The "New Character" block allows you to add pre-made characters and models to yo
 (If you have any 3d models or characters you would like to see added to the Scratch3d extension feel free to send suggestions or even better 3d models to scratch3dmodels@gmail.com. .stl, .obj or .blender preferred) 
 
 ### New Planet
+
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Planet/Screen%20Shot%202015-08-11%20at%207.18.15%20PM.png)
 
 The "New Planet" block allows you to create a 3d model of the major celestial bodies with in our solar system using just one block. The size and position of the planet can also be specified in the block. This block uses the Threex.planets extension for THREE.js created by Jerome Etienne.
 
 ### Move
+
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.24.21%20PM.png)
 
 The "Move" block gives you the ability to programmatically move objects around in your scene. Using this block, objects such as shapes, and characters can be moved a given number of steps in a given direction each time the block is called. The "Variable" that this block takes in is a specific geometry variable that your have previously created in your scratch code. For example a shape, planet, or character. 
 
+* "Left" moves your object along the negative X-axis.
+* "Right" moves your object along the positive X-axis.
+* "Up" moves your object along the positive Y-axis.
+* "Down" moves your object along the negative Y-axis.
+* "Forward" moves your object along the negative Z-axis.
+* "Back" moves your object along the positive Z-axis.
 
 ### Rotate
+
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.32.58%20PM.png)
+
+The "Rotate" block allows you to rotate a specified object such as a shape a given number of degrees in a given direction. The "Variable" that this block takes in is a specific geometry variable that your have previously created in your scratch code. For example a shape, planet, or character.
+
+* A negative number of degrees along the Y-axis will rotate your object right.
+* A positive number of degrees along the Y-axis will rotate your object left.
+* A negative number of degrees along the X-axis will rotate your object down.
+* A positive number of degrees along the X-axis will rotate your object up.
+* A negative number of degrees along the Z-axis will roll your object right.
+* A negative number of degrees along the Z-axis will roll your object left.
 
 ### New Material 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.41.40%20PM.png)
 
-### Apply FPV Controls to Object
-![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.38.15%20PM.png)
+The "New Material" block allows you to create ne materials to add to your geometry's, most commonly to shapes. This in return allows you to change the color of those objects and even map images to them.
+
+### Change Material Color
+
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Chane%20gaterial%20Color/Screen%20Shot%202015-08-13%20at%206.39.18%20PM.png)
+
+The "Change Material Color" block allows you to give the material you create a specific color. To change the color of the material for basic colors can be done by entering just the color exp. red, green, blue. (Must be entered in all lowercase) The block can also take in any hexadecimal representation of a color too. exp. "#FF0000" (red)
+
+### Set Material Image
+
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.54.17%20PM.png)
+
+The "Set Material Image" block allows you to add a image to a given material. For example passing in a material variable into the block and selecting the "Crate" option from the drop down menu will allow you to create a object that looks like a create when the material is applied to a cube.
 
 ### Apply Material
+
+The apply material block allows you to change to look of a given geometry that is passed into the "
+
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Apply%20Material%20To/Screen%20Shot%202015-08-13%20at%206.40.40%20PM.png)
+
+### Apply FPV Controls to Object
+
+![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.38.15%20PM.png)
+
+The "Apply FPV Controls to Object" block allows you to easily add keyboard controls to you character. Giving you the ability to navigate your character through your scene from a first person view point. The block takes in a "Variable", the object you wish to apply the first person controls to, a "Move Speed", the speed at which your object will move through your scene and a "Look Speed", how quickly your object will turn left or right to look around your scene.
+
+* "Left Arrow" moves your object left.
+* "Right Arrow" moves your object right.
+* "Up Arrow" moves your object forward, or along the Z-axis in the negative direction.
+* "Down Arrow" moves your object back, or along the Z-axis in the positive direction.
+* "A" key turns your object left, or rotates it a positive number of degrees along the Y-axis.
+* "D" key turns your object right, or rotates it a negative number of degrees along the Y-axis.
 
 ### Scale
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Scale/Screen%20Shot%202015-08-13%20at%206.41.33%20PM.png)
 
-### Change Material Color
-![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Chane%20gaterial%20Color/Screen%20Shot%202015-08-13%20at%206.39.18%20PM.png)
-
 ### When Key Pressed
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/When%20Key%20Pressed/Screen%20Shot%202015-08-11%20at%207.55.57%20PM.png)
-
-### Set Material Image
-![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.54.17%20PM.png)
-
 
 
