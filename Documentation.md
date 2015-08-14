@@ -103,9 +103,10 @@ The "Set Material Image" block allows you to add a image to a given material. Fo
 
 ### Apply Material
 
-The apply material block allows you to change to look of a given geometry that is passed into the "
-
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Apply%20Material%20To/Screen%20Shot%202015-08-13%20at%206.40.40%20PM.png)
+
+The apply material block allows you to change the look of a given geometry to that of a material you have perviously created in you scratch code.
+
 
 ### Apply FPV Controls to Object
 
@@ -121,9 +122,13 @@ The "Apply FPV Controls to Object" block allows you to easily add keyboard contr
 * "D" key turns your object right, or rotates it a negative number of degrees along the Y-axis.
 
 ### Scale
+
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Scale/Screen%20Shot%202015-08-13%20at%206.41.33%20PM.png)
+
+The scale block allows you to change the size of a given geometry. i.e A character, shape or planet. To increase the size of a object pass in values greater that 1 for the X,Y, and Z axis and less than 1 to shrink the object.  
 
 ### When Key Pressed
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/When%20Key%20Pressed/Screen%20Shot%202015-08-11%20at%207.55.57%20PM.png)
 
+The "When Key Pressed" hat blocks allows you to control what happens in you scene when the user presses a key. Certain keys cannot be used when other blocks are being used. For example you cannot use the arrow keys, A key or D key when using the "Apply FPV Controls" block because those keys are already being used by that block. This block is used when using Scratch3d instead of the regular "When Key Pressed" hat block in scratch because it increases the efficiency of your program.
 
