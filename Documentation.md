@@ -3,7 +3,7 @@
 ### New 3D World 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20World/Screen%20Shot%202015-08-11%20at%206.09.41%20PM.png)
 
-The "New 3D World" block allows the programmer to add in a new 3-dimensional scene to their program. 
+The "New 3D World" block allows the programmer to add a new 3-dimensional scene to their program. 
 [Full Block Documentation  ](https://github.com/scratch3d/Scratch3d-resources/wiki/New-World-Block)
 
 ### Add Camera Controls
@@ -50,7 +50,7 @@ The "New Light" block adds a new light of a given type, color, intensity, and po
 
 The "New Character" block allows you to add pre-made characters and models to your scene. Scratch3d currently only has a few models but we are currently working on getting many more. 
 
-(If you have any 3d models or characters you would like to see added to the Scratch3d extension feel free to send suggestions or even better 3d models to scratch3dmodels@gmail.com. .stl, .obj or .blender preferred) 
+(If you have any 3d models or characters you would like to see added to the Scratch3d extension feel free to send suggestions or even better 3d models to scratch3dmodels@gmail.com. .stl, .obj or .blender files are preferred) 
 
 ### New Planet
 
@@ -75,31 +75,31 @@ The "Move" block gives you the ability to programmatically move objects around i
 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.32.58%20PM.png)
 
-The "Rotate" block allows you to rotate a specified object such as a shape a given number of degrees in a given direction. The "Variable" that this block takes in is a specific geometry variable that your have previously created in your scratch code. For example a shape, planet, or character.
+The "Rotate" block allows you to rotate a specified object such as a shape a given number of degrees in a given direction. The "Variable" that this block takes in is a specific geometry variable that must have been previously created in your scratch code. For example a shape, planet, or character.
 
 * A negative number of degrees along the Y-axis will rotate your object right.
 * A positive number of degrees along the Y-axis will rotate your object left.
 * A negative number of degrees along the X-axis will rotate your object down.
 * A positive number of degrees along the X-axis will rotate your object up.
 * A negative number of degrees along the Z-axis will roll your object right.
-* A negative number of degrees along the Z-axis will roll your object left.
+* A positive number of degrees along the Z-axis will roll your object left.
 
 ### New Material 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.41.40%20PM.png)
 
-The "New Material" block allows you to create ne materials to add to your geometry's, most commonly to shapes. This in return allows you to change the color of those objects and even map images to them.
+The "New Material" block allows you to create materials to add to your geometry's, most commonly to shapes. This in return allows you to change the color of those objects and even map images to them.
 
 ### Change Material Color
 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Chane%20gaterial%20Color/Screen%20Shot%202015-08-13%20at%206.39.18%20PM.png)
 
-The "Change Material Color" block allows you to give the material you create a specific color. To change the color of the material for basic colors can be done by entering just the color exp. red, green, blue. (Must be entered in all lowercase) The block can also take in any hexadecimal representation of a color too. exp. "#FF0000" (red)
+The "Change Material Color" block allows you to give the materials you create a specific color. To change the color of the material for basic colors can be done by entering just the name of the color exp. red, green, blue. (Must be entered in all lowercase) The block can also take in any hexadecimal representation of a color too. exp. "#FF0000" (red)
 
 ### Set Material Image
 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.54.17%20PM.png)
 
-The "Set Material Image" block allows you to add a image to a given material. For example passing in a material variable into the block and selecting the "Crate" option from the drop down menu will allow you to create a object that looks like a create when the material is applied to a cube.
+The "Set Material Image" block allows you to add a image to a given material. For example passing a material variable into the block and selecting the "Crate" option from the drop down menu will allow you to create a object that looks like a crate when the material is applied to a cube.
 
 ### Apply Material
 
@@ -112,7 +112,7 @@ The apply material block allows you to change the look of a given geometry to th
 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.38.15%20PM.png)
 
-The "Apply FPV Controls to Object" block allows you to easily add keyboard controls to you character. Giving you the ability to navigate your character through your scene from a first person view point. The block takes in a "Variable", the object you wish to apply the first person controls to, a "Move Speed", the speed at which your object will move through your scene and a "Look Speed", how quickly your object will turn left or right to look around your scene.
+The "Apply FPV Controls to Object" block allows you to easily add keyboard controls to you character. Giving you the ability to navigate your character through your scene from a first person view point. This block takes in a "Variable", the object you wish to apply the first person controls to, a "Move Speed", the speed at which your object will move through your scene and a "Look Speed", how quickly your object will turn left or right to look around your scene.
 
 * "Left Arrow" moves your object left.
 * "Right Arrow" moves your object right.
@@ -125,7 +125,7 @@ The "Apply FPV Controls to Object" block allows you to easily add keyboard contr
 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Scale/Screen%20Shot%202015-08-13%20at%206.41.33%20PM.png)
 
-The scale block allows you to change the size of a given geometry. i.e A character, shape or planet. To increase the size of a object pass in values greater that 1 for the X,Y, and Z axis and less than 1 to shrink the object.  
+The scale block allows you to change the size of a given geometry. i.e A character, shape or planet. To increase the size of a object pass in values greater than 1 for the X,Y, and Z axis and less than 1 to shrink the object.  
 
 ### When Key Pressed
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/When%20Key%20Pressed/Screen%20Shot%202015-08-11%20at%207.55.57%20PM.png)
