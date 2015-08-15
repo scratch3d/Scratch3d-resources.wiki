@@ -14,7 +14,7 @@ The "Add Camera Controls" block allows the programmer to add in a specified came
 ### Camera Look At
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Camera%20Look%20At/Screen%20Shot%202015-08-11%20at%206.16.43%20PM.png)
 
-The "Camera Look At" block focus the camera one a specified side of a specified object. Fallowing that object and staying focussed on the given side of the object, even as the object moves and rotates with in the scene. [Full Block Documentation](https://github.com/scratch3d/Scratch3d-resources/wiki/Camera-Look-At)
+The "Camera Look At" block focus the camera on a specified side of a specified object. Fallowing that object and staying focussed on the given side of the object, even as the object moves and rotates within the scene. [Full Block Documentation](https://github.com/scratch3d/Scratch3d-resources/wiki/Camera-Look-At)
 
 ### Move Camera
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Move%20Camera/Screen%20Shot%202015-08-11%20at%206.29.13%20PM.png)
@@ -42,7 +42,7 @@ The "New Shape" block allows you to easy add basic geometric shapes to your scen
 ### New Light
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/Materials/Screen%20Shot%202015-08-11%20at%207.20.05%20PM.png)
 
-The "New Light" block adds a new light of a given type, color, intensity, and position. To change the color of the light can be done for basic colors by enter just the color exp. red, green, blue. (Must be entered in all lowercase) The block can also take in any hexadecimal representation of a color. exp. "#FF0000" (red)
+The "New Light" block adds a new light of a given type, color, intensity, and position. To change the color of the light for basic colors you can just enter the color name exp. red, green, blue. (Must be entered in all lowercase) The block can also take in any hexadecimal representation of a color. exp. "#FF0000" (red)
 
 ### New Characters
 
@@ -56,7 +56,7 @@ The "New Character" block allows you to add pre-made characters and models to yo
 
 ![](https://github.com/scratch3d/Scratch3d-resources/blob/master/ScratchX%20Documentation%20Files/Blocks/Images/New%20Planet/Screen%20Shot%202015-08-11%20at%207.18.15%20PM.png)
 
-The "New Planet" block allows you to create a 3d model of the major celestial bodies with in our solar system using just one block. The size and position of the planet can also be specified in the block. This block uses the Threex.planets extension for THREE.js created by Jerome Etienne.
+The "New Planet" block allows you to create a 3d model of any of the major celestial bodies with in our solar system using just one block. The size and position of the planet can also be specified in the block. This block uses the Threex.planets extension for THREE.js created by Jerome Etienne.
 
 ### Move
 
