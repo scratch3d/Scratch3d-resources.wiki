@@ -141,7 +141,7 @@ The "When Key Pressed" hat blocks allows you to control what happens in you scen
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Friction.png
 )
 ### Set Restitution Of
-![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/New%20Physics%20Material.png
+![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/set%20Restitution.png
 )
 ### Set Weight Of
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Weigth.png
