@@ -132,3 +132,16 @@ The scale block allows you to change the size of a given geometry. i.e A charact
 
 The "When Key Pressed" hat blocks allows you to control what happens in you scene when the user presses a key. Certain keys cannot be used when other blocks are being used. For example you cannot use the arrow keys, A key or D key when using the "Apply FPV Controls" block because those keys are already being used by that block. This block is used when using Scratch3d instead of the regular "When Key Pressed" hat block in scratch because it increases the efficiency of your program.
 
+# Physics Blocks
+
+### New Physics Material
+
+### Set Friction
+
+### Set Restitution Of
+
+### Set Weight Of
+
+### Set Linear Velocity
+
+### Set Angular Velocity
