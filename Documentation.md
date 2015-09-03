@@ -135,7 +135,7 @@ The "When Key Pressed" hat blocks allows you to control what happens in you scen
 # Physics Blocks
 
 ### New Physics Material
-![](https://github.com/Scratch3d-resources/ScratchX Documentation Files/Blocks/Images/physicsImages/Block Types/New Physics Material.png
+![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/New%20Physics%20Material.png
 )
 ### Set Friction
 
