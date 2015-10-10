@@ -138,13 +138,17 @@ The "When Key Pressed" hat blocks allows you to control what happens in you scen
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/New%20Physics%20Material.png
 )
 
-The "New Physics Material" block allows you to add physics simulations to your scratch3D program. Scratch3D utilizes the Physijs physics plug in for Three.js (http://chandlerprall.github.io/Physijs/). This block takes in three arguments, A material type, A friction value ranging from 0 to 1, and a Restitution value(bounciness) ranging from 0 to 1. A a object with a physics material applied to it will only interact with objects that also have physics materials applied to them. YOU MUST ALSO have gravity turned ON in your "New 3d World" block to use physics materials in your program.     
+The "New Physics Material" block allows you to add physics simulations to your scratch3D program. Scratch3D utilizes the Physijs physics plug in for Three.js (http://chandlerprall.github.io/Physijs/). This block takes in three arguments, A material type, A friction value ranging from 0 to 1, and a Restitution value(bounciness) ranging from 0 to 1. A a object with a physics material applied to it will only interact with other objects that have physics materials applied to them. YOU MUST ALSO have gravity turned ON in your "New 3d World" block to use physics materials in your program.     
 ### Set Friction
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Friction.png
 )
+
+The "Set Friction" block takes in a object that has already had a physics material applied to it and changes the friction value of that object to whatever you value passed into it. These values only range between 0.0 to 1.0.
 ### Set Restitution Of
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/set%20Restitution.png
 )
+
+
 ### Set Weight Of
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Weigth.png
 )
