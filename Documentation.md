@@ -143,15 +143,19 @@ The "New Physics Material" block allows you to add physics simulations to your s
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Friction.png
 )
 
-The "Set Friction" block takes in a object that has already had a physics material applied to it and changes the friction value of that object to whatever you value passed into it. These values only range between 0.0 to 1.0.
+The "Set Friction" block takes in a object that has already had a physics material applied to it and changes the friction value of that object to whatever value passed into it. These values only range between 0.0 to 1.0.
 ### Set Restitution Of
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/set%20Restitution.png
 )
 
+The "Set Restitution" block changes the bounciness of an object that has had a physics material applied to it. It takes in two arguments, first an object that has had a physics material applied to it and second a value ranging from 0.o to 1.0.  
 
 ### Set Weight Of
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Weigth.png
 )
+
+The "Set Weight" block allows you to change the weight of the object you pass into it. The block takes in two arguments, first a object that has had a physics material applied to it and second the new weight value you wish to add to the object passed in as the first argument.
+
 ### Set Linear Velocity
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Linear%20Velocity.png
 )
