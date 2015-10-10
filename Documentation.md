@@ -148,7 +148,7 @@ The "Set Friction" block takes in a object that has already had a physics materi
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/set%20Restitution.png
 )
 
-The "Set Restitution" block changes the bounciness of an object that has had a physics material applied to it. It takes in two arguments, first an object that has had a physics material applied to it and second a value ranging from 0.o to 1.0.  
+The "Set Restitution" block changes the bounciness of an object that has had a physics material applied to it. It takes in two arguments, first an object that has had a physics material applied to it and second a value ranging from 0.0 to 1.0.  
 
 ### Set Weight Of
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Weigth.png
@@ -159,6 +159,18 @@ The "Set Weight" block allows you to change the weight of the object you pass in
 ### Set Linear Velocity
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Linear%20Velocity.png
 )
+The "Set Linear Velocity" block allows you to set the velocity of an object. A real world example of this is like throwing a ball. If you throw a ball in the air it will start moving in a given direction depending how much froce you apply to it in the x, y and z direction. As it travels though the air though gravity will eventual pull it back to the ground. Friction will also play a role in the movement of the ball. This block takes in four arguments. 
+
+*A object that has already had a physics material applied to it. 
+*A velocity value for the objects X, Y, and Z axis.
+A negative value passed into the X axis will move the object left.
+A positive value passed into the X axis will move the object right.
+A negative value passed into the Y axis will move the object down.
+A positive value passed into the Y axis will move the object up.
+A negative value passed into the Z axis will move the object forward.
+A positive value passed into the Z axis will move the object backward.
 ### Set Angular Velocity
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Angular%20Velocity.png
 )
+
+The "Set Angular Velocity" allows you to adjust the rotational velocity of an object. Angular Velocity is very similar to Linear Velocity except for the fact that angular velocity determines how fast a object will spin along each of its axis.
