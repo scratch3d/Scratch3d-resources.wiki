@@ -137,6 +137,8 @@ The "When Key Pressed" hat blocks allows you to control what happens in you scen
 ### New Physics Material
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/New%20Physics%20Material.png
 )
+
+The "New Physics Material" block allows you to add physics simulations to your scratch3D program. Scratch3D utizlises the Physijs physics plug in for Three.js (http://chandlerprall.github.io/Physijs/). 
 ### Set Friction
 ![](https://raw.githubusercontent.com/scratch3d/Scratch3d-resources/master/ScratchX%20Documentation%20Files/Blocks/Images/physicsImages/Block%20Types/Set%20Friction.png
 )
